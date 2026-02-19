@@ -1,4 +1,4 @@
-```md
+
 # Client-Ready Survey Analytics Engagement (MaxDiff + Conjoint)
 
 This project simulates a real client-facing market research engagement end to end — from survey design and data quality validation to advanced analytics and a portfolio recommendation.
